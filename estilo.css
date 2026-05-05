@@ -11,7 +11,7 @@ body{
     background-size: cover;           /* Mocupa toda la pantalla  */
     background-attachment: fixed;     /* Mantiene la imagen fija  */
     font-family: Arial, sans-serif;
-    padding-top: 100px;
+    padding-top: 70px;
 }
 /* Estilos del encabezado */
 header {
@@ -160,7 +160,7 @@ header {
     @media (max-width: 767px) {
 
        h1 {
-            font-size: 28px;
+            font-size: 25px;
         }
 
        nav {
@@ -240,13 +240,13 @@ h3{
     scroll-margin-top: 70px;
     padding: 40px;
     text-align: center;
-    margin-top: 20px; /* Añade un margen superior para evitar solapamiento */
+    margin-top: 50px; /* Añade un margen superior para evitar solapamiento */
     box-sizing: border-box; /* Asegura que el padding no afecte al tamaño total */
   }
 
-
-
-
+#saludo {
+    margin-top: 90px;
+ }
 
 /* ____________BANNER___________________________ */
 #banner {
