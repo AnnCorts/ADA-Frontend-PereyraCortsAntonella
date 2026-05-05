@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendas y Papeleria Personalizada</title>
+    <link rel="stylesheet" type="text/css" href="estilo.css">
+</head>
+
+<body>
+    <header>
+        <h1><i>Ann Corts Journals & more</i></h1>
+
+        <nav>
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="menu">
+                <li><img class="logo" src="imagenes/LOGOdifuso.png" alt="Logo Ann Corts"></li>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#index">Novedades</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="index.html#contacto">Contacto</a></li>
+                <li>Buscar: <input class="busqueda" type="text" name="busqueda"></li>
+            </ul>
+        </nav>
+    </header>
+<!--  -->
+   <!--  hasta aca mantenemos todo igual. para que conserve el menú en todas las pags.-->
+
+    <!--   ______________SALUDO___________________________________________  -->
+
+    <section id="saludo">
+        <h3>Bienvenidos a nuestra tienda</h3>
+        <p>Cada cuaderno es una infinidad de posibilidades.</p>
+        <p>Por eso creamos varios modelos de agendas, journals y mas para que encuentres lo que mas se acomode a vos.</p>
+        <p>Esta pagina se encuentra en desarrollo.</p>
+    </section>
+
+
+    <!--   ______________PRODUCTOS___________________________________________  -->
+    <section id="productos" class="productos-detalle">  <!--agrego una clase para estilos específicos.-->
+        <h3>Nuestros productos</h3>
+
+        <!--1 _____________________________________________________________________________________________ -->
+        <article class="producto-item" id="agenda-universitaria">   <!--producto 1 - AGENDA UNIVERSITARIA-->
+            <div class="card">  
+                <a href="#agenda-universitaria">
+                    <img class="producto-img" src="imagenes/AGUNIV1.PNG" data-hover="imagenes/AGUNIV2.PNG" alt="Agenda universitaria">
+                </a>     <!--la imagen es dinamica. --> 
+            </div>
+
+            <div class="description">       <!-- descripcion -->
+                <h3>Agenda universitaria</h3>
+                <p>Abarca los meses de una cursada semestral o cuatrimestral: de febrero a julio y de agosto a enero. Se pueden hacer algunas modificaciones en casos especiales.</p>
+                <ul>
+                    <li>Plan de estudios.</li>
+                    <li>Calendario academico.</li>
+                    <li>Control de trabajos y examenes.</li>
+                    <li>Itinerario de carrera para planificar tu cursada.</li>
+                    <li>Tips de estudio semanales para mantener la motivacion.</li>
+                    <li>Secciones de planificacion mensual, semanal, registro futuro, proyectos, horarios, gastos y seguimiento de habitos.</li>
+                </ul>
+                <p>Ademas incluye portada con imagen personalizada y calendario.</p>
+            </div>
+        </article>
+
+        <!--2 _____________________________________________________________________________________________ -->
+        <article class="producto-item" id="agenda-emprendedora">   <!-- producto 2 - AGENDA EMPRENDADORA -->
+            <div class="card">
+                <a href="#agenda-emprendedora">
+                    <img class="producto-img" src="imagenes/AGEMP1.PNG" data-hover="imagenes/AGEMP2.PNG" alt="Agenda emprendedora">
+                </a>
+            </div>
+
+            <div class="description">
+                <h3>Agenda emprendedora</h3>
+                <p>Una agenda pensada para organizar tareas, ideas, proyectos y objetivos de emprendimientos personales o profesionales.</p>
+                <ul>
+                    <li>Planificacion mensual y semanal.</li>
+                    <li>Registro de proyectos y objetivos.</li>
+                    <li>Control de gastos e ingresos.</li>
+                    <li>Espacios para ideas, notas y pendientes.</li>
+                    <li>Seguimiento de habitos y logros.</li>
+                </ul>
+                <p>Tambien puede personalizarse con portada, secciones especiales y calendario.</p>
+            </div>
+        </article>
+
+        <!--3 _____________________________________________________________________________________________ -->
+        <article class="producto-item" id="agenda-mega-anual">   <!-- producto 3 - AGENDA MEGA ANUAL -->
+            <div class="card">
+                <a href="#agenda-mega-anual">
+                    <img class="producto-img" src="imagenes/AGMEGA1.PNG" data-hover="imagenes/AGMEGA2.PNG" alt="Agenda mega anual">
+                </a>
+            </div>
+
+            <div class="description">
+                <h3>Agenda mega anual</h3>
+                <p>Agenda anual completa para organizar metas, fechas importantes, proyectos y rutinas durante todo el año.</p>
+                <ul>
+                    <li>Vista anual, mensual y semanal.</li>
+                    <li>Registro futuro y planificacion de objetivos.</li>
+                    <li>Control de gastos, habitos y proyectos.</li>
+                    <li>Espacios para notas, ideas y seguimiento personal.</li>
+                    <li>Secciones especiales segun tus necesidades.</li>
+                </ul>
+                <p>Incluye portada personalizada y calendario.</p>
+            </div>
+        </article>
+    </section>
+
+
+    <!--______________________________________mantengo el mismo footer en todas las paginas para que se vea igual -->
+    <footer>
+        <p>Derechos de autor &copy; 2026 Ann Corts Journals & more</p>
+        <a href="https://wa.me/message/CWSALLKXGSIYO1">
+            <img id="miImagen" class="logo2" src="imagenes/wsp-logo.png" alt="WhatsApp" onmouseover="cambiarImagen('imagenes/wsp-logo-rosa.jpg')" onmouseout="restaurarImagen('imagenes/wsp-logo.png')">
+        </a>
+    </footer>
+
+    <script src="java.js"></script>
+</body>
+</html>

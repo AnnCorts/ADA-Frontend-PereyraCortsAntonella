@@ -1,0 +1,441 @@
+/*______________BODY__________________*/
+* {     /*selector universal*/
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+
+body{
+    color: rgb(0, 0, 0);             /* color por si falla la imagen  */
+    background-image:url(imagenes/cielo7.png);
+    background-size: cover;           /* Mocupa toda la pantalla  */
+    background-attachment: fixed;     /* Mantiene la imagen fija  */
+    font-family: Arial, sans-serif;
+    padding-top: 100px;
+}
+/* Estilos del encabezado */
+header {
+  background-color: #FED7E2;
+  padding: 20px 40px;
+
+  position: fixed;        /*LO FIJA AUNQUE SE SCROLEE*/
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;            /* para que quede arriba de todo siempre  */
+
+  color: rgb(5, 156, 91);
+  background-image:url(imagenes/nubesrosa.jpg);
+   box-sizing: border-box; /* Añade esta propiedad para incluir el padding en el ancho total */
+
+}
+
+
+
+    /*_inicio___________NAVEGADOR_____________________*/
+    nav ul{     /*estilos para el contenedor de los items del header*/
+        list-style: none;
+        margin: 0px;
+        padding: 0px;
+        display: flex;           /* para organizar los items en fila */
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;          /*para que los items se ajusten en varias filas si no entran en una sola*/
+        gap: 12px 20px;
+    }
+    
+
+    
+    nav a{    /* los items del menu */
+    
+    color: rgba(9, 147, 87, 0.737);
+    text-decoration: none;
+    padding: 5px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: medium;
+    }
+    
+
+    nav a:hover{          /* qué pasa cuando pasan el cursor por los items del header */
+    color:rgb(255, 80, 130);
+    /*font-stretch: expanded;*/
+    }
+    
+    .logo{
+    border-radius: 50%;
+    width: 48px;
+    padding: 5px;
+    position:static; /* Cambia la posición a static */
+    transform: translate(-50%, -50%); /* Centra horizontalmente la imagen */
+    height: 48px;  /* Asegura que la altura sea igual al ancho para mantener la proporción circular */
+    object-fit: contain;  /* Asegura que la imagen se ajuste dentro del contenedor sin distorsionarse */  
+    display: block; /* Asegura que la imagen se comporte como un bloque para aplicar el hover correctamente */
+    }
+
+    .logo:hover{
+        width: 48px;  /* Mantiene el mismo ancho para evitar que se distorsione al hacer hover */
+        transform: scale(1.15);  /*se hace mas grande*/ 
+    }
+
+
+
+    
+    .logo2{     /*wsp*/
+        border-radius: 50%;
+        width: 48px;
+        padding: 5px;
+        position:fixed ; /* Cambia la posición a fixed */
+        top: 90%; /* Centra verticalmente la imagen */
+        right: 1px; /* Ajusta la posición a la izquierda */
+        transform: translate(-50%, -50%); /* Centra horizontalmente la imagen */
+        bottom: 20px;
+        right: 20px;
+        }
+    
+        
+
+    nav {
+    
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+    }
+
+    .menu-toggle {   
+        display: none;    /*vista en pc*/
+        width: 44px;
+        height: 44px;
+        padding: 8px;
+        background-color: #FED7E2;
+        border: 1px solid rgba(207, 81, 144, 0.35);
+        border-radius: 6px;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {  /*vista en celu*/
+        display: block;
+        width: 100%;
+        height: 3px;
+        margin: 5px 0;
+        background-color: rgba(9, 147, 87, 0.85);
+        border-radius: 2px;
+        transition: 0.3s;
+    }
+        /*__________animacion___________________________*/
+    .menu-toggle.activo span:nth-child(1) {        
+        transform: translateY(8px) rotate(45deg);   /*gira*/
+    }
+
+    .menu-toggle.activo span:nth-child(2) {
+        opacity: 0;                                /*desparece*/
+    }
+
+    .menu-toggle.activo span:nth-child(3) {
+        transform: translateY(-8px) rotate(-45deg);   /*gira al reves*/
+    }
+            
+
+
+    /*__________RESPONSIVE___________________________*/
+    @media (max-width: 767px) {
+        header {
+        background-color:  rgba(232, 104, 159, 0.661);
+        font-size: 16px;
+        padding: 14px 20px;
+        }
+    }
+    
+    @media (min-width: 1200px) {
+        header {
+        width: 100%;
+        }
+    }
+    /*Esto ajusta el ancho del encabezado a 1200 píxeles en pantallas con un ancho mínimo de 1200 píxeles.*/
+    
+    nav .busqueda {
+        width: 130px;
+    }
+
+    @media (max-width: 767px) {
+
+       h1 {
+            font-size: 28px;
+        }
+
+       nav {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .menu-toggle {
+            display: block;
+        }
+        /*_______menu_________*/ 
+        nav ul {
+            flex-direction: column;
+            width: 100%;
+            max-height: 0;
+            overflow: hidden;          /*oculto por defecto*/
+            opacity: 0;
+            transition: max-height 0.3s ease, opacity 0.3s ease;
+        }
+ 
+        nav ul.activo {                /*cuandop se activa*/
+            max-height: 420px;
+            opacity: 1;
+            padding-top: 10px;
+        }
+
+        nav li {
+            width: 100%;
+            text-align: center;
+        }
+
+        nav a {
+            display: block;
+            padding: 10px;
+        }
+
+        nav .busqueda {
+            width: 100%;
+            max-width: 240px;
+        }
+
+        .grid {
+            grid-template-columns: 1fr;
+        }
+
+        #banner h2 {
+            font-size: 28px;
+        }
+    }
+
+
+
+h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;  
+    font-size: 38px;
+    text-align: center;
+    color:rgb(26, 134, 134);
+    text-shadow: 1px 2px 8px bisque;
+ }
+
+h2 {
+    color: #2F4F4F;
+    margin: 0;
+  }
+
+  /* segundo titulo*/
+h3{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 28px;
+    text-align: center;
+    color:rgba(207, 81, 144, 0.842);
+    margin-bottom: 20px;
+
+ }
+   /*______________SECCIONES________________________*/
+  section {
+    scroll-margin-top: 70px;
+    padding: 40px;
+    text-align: center;
+    margin-top: 20px; /* Añade un margen superior para evitar solapamiento */
+    box-sizing: border-box; /* Asegura que el padding no afecte al tamaño total */
+  }
+
+
+
+
+
+/* ____________BANNER___________________________ */
+#banner {
+    position: relative;
+    text-align: center;
+    padding: 100px 20px;
+
+    background-image: url("imagenes/banner.jpg");
+    background-size: cover;        /*con contain se veian lindo los bordes en pc pero muy cargadoen mobile*/ 
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #FED7E2;
+
+    color: white;
+    z-index: 1;
+}
+
+#banner::before {      /* capa oscura para mayor legibilidad*/
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(50, 30, 10, 0.35); 
+    z-index: 0;
+}
+
+#banner > * {   /* contenido arriba */
+    position: relative;
+    z-index: 2;
+}
+
+#banner  h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+#banner p {
+    margin-bottom: 25px;
+    font-size: 17px;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+
+}
+
+
+
+  /* _________GRID IMAGENES DE PRODUCTOS__________________ */  
+.grid {
+    display: grid;                                          /* en pc */
+    grid-template-columns: repeat(3, 1fr);              /*  columnas = 3  */
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.grid div:hover {
+    transform: translateY(-5px);                                        /* salto*/
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);            /* Sombra abajo de las tarjetas */
+}
+
+/* _________IMAGENES DE PRODUCTOS__________________ */
+.card {
+    background: #FED7E2;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: 0.3s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05); 
+
+}
+
+.card img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;              /* para que se vea completa*/
+    background-color: #fff7fb;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    filter: brightness(0.95);
+}
+
+.card p {
+    font-weight: 500;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}    
+
+.description {
+    text-align: left;
+} 
+
+.description h3 {
+    text-align: left;
+}
+
+.productos-detalle {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.producto-item {
+    display: grid;     /* para organizar la imagen y la descripcion en columnas */
+    grid-template-columns: minmax(220px, 360px) 1fr;  
+    gap: 30px;
+    align-items: start;
+}
+
+.producto-item .card {
+    margin: 0;
+}
+
+.producto-item .description {
+    margin: 0;
+    padding: 20px;
+}
+
+.description ul {
+    margin: 15px 0;
+    padding-left: 20px;
+}
+
+.description li {
+    display: list-item;    /* para que se vea el punto de la lista */
+    margin-bottom: 8px;
+}
+
+@media (max-width: 767px) {
+    .producto-item {
+        grid-template-columns: 1fr;    /* en 1 columna img y descripcion*/
+    }
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+blockquote {
+    font-style: italic;
+    margin: 20px auto;
+    max-width: 500px;
+}
+/* ____________FORMULARIO_____________ */
+form {                 /*vista en verical*/
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 0 auto; /* se agrega el 0 */
+        
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+        border-radius: 5px;
+}
+
+button {
+    background-color: #FED7E2;
+    color: rgba(207, 81, 144, 0.842);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+    font-weight: bold;
+    letter-spacing: 0.2px
+}
+
+button:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+
+
+
+  /*______________FOOTER___________________________*/
+ 
+  footer {
+    background-color: #FED7E2;
+    padding: 20px;
+    text-align: center;
+    background-image:url(imagenes/sueloflores.jpg);
+     box-sizing: border-box; /*esta propiedad incluye el padding en el ancho total */
+  }
+  

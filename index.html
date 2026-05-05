@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">  
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">      <!-- responsive -->
+
+        <title>Agendas y Papelería Personalizada</title>
+        <link rel="stylesheet" type="text/css" href="estilo.css">            <!-- conecto al css -->
+    </head>
+      <!--  __________________________________________________________________________ -->
+      <!--  __________________________BODY________________________________________________ -->
+  <body>
+      <!--  _________________________HEADER_____________________________________ -->
+
+    <header>
+      <h1><i> Ann Corts Journals & more</i></h1>
+      <nav>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">  <!-- boton hamburguesa -->
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="menu">                                                                     <!-- menu -->
+          <li><img class="logo" src="imagenes/LOGOdifuso.png" alt="Logo Ann Corts"></li>      <!-- logo de marca -->
+          <li><a href="index.html">Inicio</a></li> <!--para cuando agregue mas paginas.-->
+          <!--dejo este espacio por si agrego nuevas paginas mas adelante-->
+          <li><a href="#index">Novedades</a></li>
+          <li><a href="#productos">Productos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li>Buscar:  <input class="busqueda" type="text" name="ejemplo" /> </li>
+        </ul>
+
+      </nav>
+    </header>
+
+    <!--  ______________________BANNER_______________________________________________ -->
+    <section id="banner">                                                     <!-- mas adelante haré que vayan deslizando banners con info y ofertas -->
+      <h2>Ann Corts Journals & more</h2>
+      <p>Organización con estilo</p>
+      <button>Ver promos</button>                                              <!-- luego se linkeaá a pagina de ofertas -->
+    </section>
+
+    <!--  ___________________INDEX (inicio)________________________________________________ -->
+    <section id="index">                                                            <!-- luego cambiaré la etiqueta y el escrito -->
+      <h3>Bienvenidos a nuestra tienda</h3>
+      <p>En nuestra tienda encontrarás una amplia selección de agendas y papelería personalizada con diseños únicos y encantadores.</p>
+      <p>Porque creemos que la organización es clave para el éxito.</p>
+      <p>Organizar no solo te ayuda a reorganizar tu vida, sino también a alcanzar tus objetivos y a encontrar tu propio camino.</p>
+    </section>
+
+
+
+    <!--  ___________________PRODUCTOS_____________________________________________________ -->
+    <section id="productos">
+      <h3>Nuestros productos</h3>
+      <p>Explora nuestra colección de agendas y papelería personalizada. ¡Seguro encontrarás algo que te encante!</p>
+      <!--  información sobre productos -->
+      <h2>Agendas</h2>                                                  <!-- proximamente secciones con otros productos -->
+        
+      <div class="grid">                                                       <!-- en css hace tres columnas -->
+
+        <div class="card">                                               <!-- para llamar a las imagenes -->
+          <a href="productos.html#agenda-universitaria">                          <!-- link a la otra pagina -->
+            <img class="producto-img" src="imagenes/AGUNIV1.PNG" data-hover="imagenes/AGUNIV2.PNG" alt="Agenda universitaria">
+          </a>
+          <p>Agenda universitaria</p>
+        </div>
+
+        <div class="card">
+          <a href="productos.html#agenda-emprendedora">
+            <img class="producto-img" src="imagenes/AGEMP1.PNG" data-hover="imagenes/AGEMP2.PNG" alt="Agenda emprendedora">
+          </a>
+          <p>Agenda emprendedora</p>
+        </div>
+
+        <div class="card">
+          <a href="productos.html#agenda-mega-anual">
+            <img class="producto-img" src="imagenes/AGMEGA1.PNG" data-hover="imagenes/AGMEGA2.PNG" alt="Agenda mega anual">
+          </a>
+          <p>Agenda mega anual</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!--  ________________TESTIMONIOS__________________________________________________________ -->
+    <section id="testimonial">
+      <h3>Testimonios</h3>
+        <blockquote>
+          "¡La agenda universitaria me ayudó a llevar todas las materias al día. Tienen una sección de materias que es súper útil para organizar los temas de estudio!"
+          <cite>- Clara Pérez.</cite>
+        </blockquote>
+
+        <blockquote>
+          "Soy docente y las agendas me ayudaron a llevar todas las clases sin olvidarme de nada. ¡Recomiendo!"
+          <cite>- Romina Cortéz.</cite>
+        </blockquote>
+    </section>
+
+
+    <!--  ______________CONTACTO____________________________________________________________ --> 
+    <section id="contacto">                               <!-- dentro de la seccion contacto hay una frase y el formulario -->
+      <h3>Contacto</h3>      <!-- mas adelante pondré una imagen de fondo. quizas una nube. -->
+      <p>Cada cuaderno es una infinidad de posibilidades.</p>
+      <p>Por eso creamos varios modelos de agendas, journals y más para que encuentres lo que mas se acomode a vos.</p>
+      <p>No dudes en dejarnos tus sugerencias .</p>
+      <p>Si tienes alguna pregunta o deseas realizar un pedido personalizado, no dudes en ponerte en contacto con nosotros.</p><br>
+    
+      <!-- _______________formulario de contacto_____________________ -->
+      <form id="formContacto">                              <!-- id para pasarle al Js -->
+
+        <label>Nombre</label>
+        <input id="nombre" type="text" placeholder="Nombre" required>            <!-- con validacion -->
+          
+        <label>Correo Electrónico</label>
+        <input id="email" type="email" placeholder="Correo Electrónico" required>
+          
+        <label>Mensaje</label>      
+        <textarea id="mensaje" placeholder="Mensaje" required></textarea>
+          
+        <button type="submit">Enviar</button>                        <!-- boton -->
+      </form>
+
+    </section>
+
+    <!--  _____________________FOOTER_______________________________________________ -->
+    <footer>
+      <p>Derechos de autor &copy; 2026 Ann Corts Journals & more</p>
+      <a href="https://wa.me/message/CWSALLKXGSIYO1">                                    <!-- link al wsp real  -->
+          <img id="miImagen" class="logo2" src="imagenes/wsp-logo.png" alt="WhatsApp" onmouseover="cambiarImagen('imagenes/wsp-logo-rosa.jpg')" onmouseout="restaurarImagen('imagenes/wsp-logo.png')">
+      </a>                       <!-- imagenes de wsp para que cambie de color // logo flotante-->
+    </footer>
+
+  <script src="java.js"></script>        <!-- javaScript -->
+  </body>
+</html>
